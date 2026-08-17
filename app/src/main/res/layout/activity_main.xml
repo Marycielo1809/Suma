@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#0F1B2D"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- TÍTULO -->
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:text="Sumar 2 Números"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <!-- PRIMER NÚMERO -->
+    <EditText
+        android:id="@+id/edtNumero1"
+        android:layout_width="280dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="70dp"
+        android:hint="Primer número"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#6B8CBA"
+        android:textSize="18sp"
+        android:backgroundTint="#6B8CBA"
+        android:inputType="numberDecimal" />
+
+    <!-- SIGNO + -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:text="+"
+        android:textColor="#4DB8FF"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <!-- SEGUNDO NÚMERO -->
+    <EditText
+        android:id="@+id/edtNumero2"
+        android:layout_width="280dp"
+        android:layout_height="56dp"
+        android:hint="Segundo número"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#6B8CBA"
+        android:textSize="18sp"
+        android:backgroundTint="#6B8CBA"
+        android:inputType="numberDecimal" />
+
+    <!-- RESULTADO -->
+    <TextView
+        android:id="@+id/txtResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="70dp"
+        android:text="Resultado: -"
+        android:textColor="#4DB8FF"
+        android:textSize="26sp" />
+
+    <!-- BOTÓN -->
+    <Button
+        android:id="@+id/Calcular"
+        android:layout_width="280dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="70dp"
+        android:text="Calcular"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:backgroundTint="#2D6BE4" />
+
+</LinearLayout>
